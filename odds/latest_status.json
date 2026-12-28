@@ -1,17 +1,19 @@
 {
-  "time": "2026-12-28T23:03:29.293802+08:00",
+  "time": "2026-12-28T23:04:35.774576+08:00",
   "date": "2026-12-28",
   "snapshots": 0,
   "errors_sample": [
-    "ST R1: HTTP 200 len=4676",
-    "ST R2: HTTP 200 len=4676",
-    "ST R3: HTTP 200 len=4676",
-    "ST R4: HTTP 200 len=4676",
-    "ST R5: HTTP 200 len=4676",
-    "ST R6: HTTP 200 len=4676",
-    "ST R7: HTTP 200 len=4676",
-    "ST R8: HTTP 200 len=4676",
-    "ST R9: HTTP 200 len=4676",
-    "ST R10: HTTP 200 len=4676"
+    "HV R1: NOT JSON | <!doctype html><html lang=\"zh-HK\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"/favicon.ico\"/><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/c",
+    "HV R2: NOT JSON | <!doctype html><html lang=\"zh-HK\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"/favicon.ico\"/><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/c",
+    "HV R3: NOT JSON | <!doctype html><html lang=\"zh-HK\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"/favicon.ico\"/><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/c",
+    "HV R4: NOT JSON | <!doctype html><html lang=\"zh-HK\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"/favicon.ico\"/><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/c",
+    "HV R5: NOT JSON | <!doctype html><html lang=\"zh-HK\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"/favicon.ico\"/><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/c",
+    "HV R6: NOT JSON | <!doctype html><html lang=\"zh-HK\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"/favicon.ico\"/><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/c",
+    "HV R7: NOT JSON | <!doctype html><html lang=\"zh-HK\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"/favicon.ico\"/><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/c",
+    "HV R8: NOT JSON | <!doctype html><html lang=\"zh-HK\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"/favicon.ico\"/><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/c",
+    "HV R9: NOT JSON | <!doctype html><html lang=\"zh-HK\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"/favicon.ico\"/><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/c",
+    "HV R10: NOT JSON | <!doctype html><html lang=\"zh-HK\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"/favicon.ico\"/><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/c",
+    "HV R11: NOT JSON | <!doctype html><html lang=\"zh-HK\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"/favicon.ico\"/><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/c",
+    "ST R1: NOT JSON | <!doctype html><html lang=\"zh-HK\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"/favicon.ico\"/><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/c"
   ]
 }
