@@ -1,9 +1,10 @@
 name: HKJC Odds Monitor
 
 on:
+  push:
   workflow_dispatch:
   schedule:
-    - cron: "*/15 * * * 0,3,6"
+    - cron: "*/15 0-15 * * 0,2,3,6"
 
 permissions:
   contents: write
@@ -20,6 +21,7 @@ jobs:
       - run: python fetch_hkjc.py
       - name: Commit snapshots
         run: |
+          mkdir -p odds
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add odds/
