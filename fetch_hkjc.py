@@ -8,7 +8,7 @@ stamp = now.strftime("%Y%m%d_%H%M%S")
 OUT_DIR = "odds"
 os.makedirs(OUT_DIR, exist_ok=True)
 
-venues = ["ST", "HV"]
+venues = ["HV", "ST"]
 rows = []
 errors = []
 
@@ -24,10 +24,18 @@ def fetch_odds(venue, race):
                 "Accept": "application/json,text/plain,*/*"
             }
         )
-        if r.status_code == 200 and r.text.strip().startswith("{"):
-            return r.json()
+        text = r.text.strip()
+        if r.status_code == 200:
+            if text.startswith("{") or text.startswith("["):
+                try:
+                    return r.json()
+                except Exception as e:
+                    errors.append(f"{venue} R{race}: JSON decode error {e}")
+            else:
+                snippet = " ".join(text.split())[:160]
+                errors.append(f"{venue} R{race}: NOT JSON | {snippet}")
         else:
-            errors.append(f"{venue} R{race}: HTTP {r.status_code} len={len(r.text)}")
+            errors.append(f"{venue} R{race}: HTTP {r.status_code} len={len(text)}")
     except Exception as e:
         errors.append(f"{venue} R{race}: {str(e)}")
     return None
@@ -50,7 +58,7 @@ status = {
     "time": now.isoformat(),
     "date": today,
     "snapshots": len(rows),
-    "errors_sample": errors[:10]
+    "errors_sample": errors[:12]
 }
 with open(f"{OUT_DIR}/latest_status.json", "w", encoding="utf-8") as f:
     json.dump(status, f, ensure_ascii=False, indent=2)
